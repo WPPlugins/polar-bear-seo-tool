@@ -1,0 +1,31 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pbseo/toc",
+	"title": "Table of contents (SEO)",
+	"category": "text",
+	"icon": "list-view",
+	"description": "A linked list of the headings on this page, kept up to date while you write.",
+	"keywords": [ "toc", "contents", "headings" ],
+	"textdomain": "polar-bear-seo-tool",
+	"attributes": {
+		"title": { "type": "string" },
+		"headings": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "object" }
+		},
+		"minLevel": { "type": "number", "default": 2 },
+		"maxLevel": { "type": "number", "default": 3 },
+		"ordered": { "type": "boolean", "default": false }
+	},
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"color": { "background": true, "text": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "pbseo-blocks",
+	"editorStyle": "pbseo-blocks-editor",
+	"style": "pbseo-blocks"
+}

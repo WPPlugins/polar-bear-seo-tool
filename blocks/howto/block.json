@@ -1,0 +1,32 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pbseo/howto",
+	"title": "How-to (SEO)",
+	"category": "text",
+	"icon": "editor-ol",
+	"description": "Step-by-step instructions, added to the page as HowTo structured data.",
+	"keywords": [ "howto", "steps", "tutorial", "schema" ],
+	"textdomain": "polar-bear-seo-tool",
+	"attributes": {
+		"description": { "type": "string", "default": "" },
+		"hours": { "type": "number", "default": 0 },
+		"minutes": { "type": "number", "default": 0 },
+		"timeText": { "type": "string", "default": "" },
+		"steps": {
+			"type": "array",
+			"default": [],
+			"items": { "type": "object" }
+		},
+		"headingLevel": { "type": "number", "default": 3 }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"color": { "background": true, "text": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "pbseo-blocks",
+	"editorStyle": "pbseo-blocks-editor",
+	"style": "pbseo-blocks"
+}

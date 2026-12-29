@@ -1,0 +1,24 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pbseo/breadcrumbs",
+	"title": "Breadcrumbs (SEO)",
+	"category": "theme",
+	"icon": "admin-links",
+	"description": "The path from the home page to the current page. Uses the same trail as the BreadcrumbList structured data.",
+	"keywords": [ "breadcrumbs", "navigation" ],
+	"textdomain": "polar-bear-seo-tool",
+	"attributes": {
+		"separator": { "type": "string", "default": "›" },
+		"showCurrent": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"color": { "text": true, "link": true },
+		"typography": { "fontSize": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "pbseo-blocks",
+	"editorStyle": "pbseo-blocks-editor",
+	"style": "pbseo-blocks"
+}

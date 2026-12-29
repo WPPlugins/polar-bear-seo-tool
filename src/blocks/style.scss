@@ -1,0 +1,97 @@
+// Front-end and editor styles. Kept light so themes can restyle them.
+
+.pbseo-faq__item {
+	margin-block: 0 1.25em;
+}
+.pbseo-faq__question {
+	margin-block: 0 0.4em;
+}
+.pbseo-faq__answer > :last-child {
+	margin-bottom: 0;
+}
+
+.pbseo-howto__duration {
+	font-weight: 600;
+}
+.pbseo-howto__steps {
+	padding-inline-start: 1.4em;
+}
+.pbseo-howto__step {
+	margin-block: 0 1.25em;
+}
+.pbseo-howto__step-title {
+	margin-block: 0 0.4em;
+}
+.pbseo-howto__image {
+	display: block;
+	max-width: 100%;
+	height: auto;
+	margin-block: 0.5em;
+	border-radius: 6px;
+}
+
+.pbseo-toc {
+	border: 1px solid rgba(127, 127, 127, 0.3);
+	border-radius: 8px;
+	padding: 1em 1.25em;
+}
+.pbseo-toc__title {
+	font-weight: 700;
+	margin: 0 0 0.5em;
+}
+.pbseo-toc__list {
+	margin: 0;
+	padding-inline-start: 1.2em;
+}
+.pbseo-toc__item {
+	margin: 0.2em 0;
+}
+@for $i from 1 through 4 {
+	.pbseo-toc__level-#{$i} {
+		margin-inline-start: $i * 1.1em;
+	}
+}
+
+.pbseo-breadcrumbs__list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.35em;
+}
+.pbseo-breadcrumbs__item {
+	margin: 0;
+	display: inline-flex;
+	gap: 0.35em;
+}
+.pbseo-breadcrumbs__sep {
+	opacity: 0.6;
+}
+
+.pbseo-business {
+	p,
+	address {
+		margin: 0 0 0.5em;
+		font-style: normal;
+	}
+
+	&__hours {
+		border-collapse: collapse;
+		margin: 0.5em 0;
+
+		caption {
+			text-align: start;
+			font-weight: 600;
+			padding-bottom: 0.25em;
+		}
+
+		th,
+		td {
+			padding: 0.2em 1em 0.2em 0;
+			text-align: start;
+			font-weight: normal;
+			border: 0;
+		}
+	}
+}

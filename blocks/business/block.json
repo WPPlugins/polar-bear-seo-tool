@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "pbseo/business",
+	"title": "Business Info (SEO)",
+	"category": "widgets",
+	"icon": "store",
+	"description": "Your business name, address, phone, email and opening hours from the Local SEO settings. Matches the LocalBusiness structured data.",
+	"keywords": [ "address", "opening hours", "contact", "local" ],
+	"textdomain": "polar-bear-seo-tool",
+	"attributes": {
+		"showName": { "type": "boolean", "default": true },
+		"showAddress": { "type": "boolean", "default": true },
+		"showPhone": { "type": "boolean", "default": true },
+		"showEmail": { "type": "boolean", "default": true },
+		"showHours": { "type": "boolean", "default": true },
+		"showMap": { "type": "boolean", "default": true }
+	},
+	"supports": {
+		"html": false,
+		"color": { "text": true, "background": true, "link": true },
+		"typography": { "fontSize": true },
+		"spacing": { "margin": true, "padding": true }
+	},
+	"editorScript": "pbseo-blocks",
+	"editorStyle": "pbseo-blocks-editor",
+	"style": "pbseo-blocks"
+}

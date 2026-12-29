@@ -1,0 +1,130 @@
+// Design tokens and pieces shared by the settings screen and the editor.
+
+$pb-accent: #e8590c;
+$pb-accent-soft: #fff1e8;
+$pb-ink: #111827;
+$pb-muted: #6b7280;
+$pb-line: #e5e7eb;
+$pb-surface: #ffffff;
+$pb-canvas: #f6f7f9;
+$pb-good: #16a34a;
+$pb-ok: #d97706;
+$pb-bad: #dc2626;
+$pb-radius: 12px;
+$pb-radius-sm: 8px;
+
+@mixin pb-focus {
+	outline: 2px solid $pb-accent;
+	outline-offset: 2px;
+}
+
+// Score ring.
+.pbseo-ring {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex: none;
+
+	&__track { stroke: $pb-line; }
+	&__value { stroke: $pb-muted; transition: stroke-dashoffset 0.4s ease, stroke 0.2s; }
+	&.is-good .pbseo-ring__value { stroke: $pb-good; }
+	&.is-ok .pbseo-ring__value { stroke: $pb-ok; }
+	&.is-bad .pbseo-ring__value { stroke: $pb-bad; }
+
+	&__label {
+		position: absolute;
+		font-size: 16px;
+		font-weight: 700;
+		color: $pb-ink;
+	}
+}
+
+// Variable input.
+.pbseo-varinput {
+	&__field {
+		position: relative;
+
+		textarea,
+		input { padding-inline-end: 36px !important; }
+	}
+
+	&__menu {
+		position: absolute;
+		inset-inline-end: 4px;
+		top: 6px;
+	}
+
+	&__toggle.components-button {
+		font-weight: 700;
+		color: $pb-accent;
+		min-width: 28px;
+		justify-content: center;
+	}
+
+	&__list { max-height: 320px; overflow: auto; }
+
+	&__preview {
+		display: flex;
+		gap: 8px;
+		align-items: baseline;
+		justify-content: space-between;
+		margin-top: 6px;
+		font-size: 12px;
+		color: $pb-muted;
+	}
+
+	&__preview-text { unicode-bidi: plaintext; }
+}
+
+.pbseo-count {
+	flex: none;
+	font-variant-numeric: tabular-nums;
+
+	&.is-over { color: $pb-bad; font-weight: 600; }
+}
+
+.pbseo-robots {
+	display: grid;
+	gap: 10px;
+
+	.components-checkbox-control__help { margin-top: 0; }
+}
+
+.pbseo-image {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	align-items: flex-start;
+
+	&__preview {
+		padding: 0;
+		border: 1px solid $pb-line;
+		border-radius: $pb-radius-sm;
+		overflow: hidden;
+		background: $pb-canvas;
+		cursor: pointer;
+		max-width: 240px;
+
+		&:focus-visible { @include pb-focus; }
+
+		img { display: block; max-width: 100%; height: auto; }
+	}
+
+	&__buttons { display: flex; gap: 6px; }
+}
+
+.pbseo-warning {
+	margin: 8px 0 0;
+	padding: 8px 10px;
+	border-radius: $pb-radius-sm;
+	background: #fef2f2;
+	color: #991b1b;
+	font-size: 12px;
+}
+
+.pbseo-muted {
+	display: block;
+	color: $pb-muted;
+	font-size: 12px;
+}

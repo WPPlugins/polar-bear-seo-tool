@@ -1,0 +1,14 @@
+{
+  "name": "polar-bear-seo-tool",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build admin=./src/admin/index.js editor=./src/editor/index.js blocks=./src/blocks/index.js metabox=./src/metabox/index.js --output-path=build",
+    "start": "wp-scripts start admin=./src/admin/index.js editor=./src/editor/index.js blocks=./src/blocks/index.js metabox=./src/metabox/index.js --output-path=build",
+    "lint:js": "wp-scripts lint-js src"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^31.0.0"
+  }
+}

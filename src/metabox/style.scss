@@ -1,0 +1,26 @@
+@use "../common/shared" as *;
+
+.pbseo-metabox {
+	max-width: 760px;
+
+	.components-tab-panel__tabs {
+		border-bottom: 1px solid $pb-line;
+		margin-bottom: 8px;
+	}
+
+	.components-panel__body {
+		border-top: 0;
+	}
+}
+
+.pbseo-term-box {
+	margin: 24px 0;
+	max-width: 800px;
+
+	&__title {
+		margin: 0;
+		padding: 12px 16px;
+		font-size: 14px;
+		border-bottom: 1px solid $pb-line;
+	}
+}
